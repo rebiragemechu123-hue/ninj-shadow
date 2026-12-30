@@ -52,3 +52,24 @@ GitHub stores and shares your Godot source project. GitHub Pages is for static w
 
 ## Notes
 This is a playable starter prototype, not a finished commercial game. It uses simple built-in 3D shapes so no external art assets are needed.
+# 🥷 NINJA SHADOW
+
+A 3D-style ninja adventure game for PC and Android, built with Godot 4.
+
+## Features
+- 3D ninja character
+- Third-person camera
+- Movement and jumping
+- Training obstacles
+- Energy orb collection
+- Touchscreen controls
+
+## Platforms
+- Windows PC
+- Android
+
+## Engine
+Godot 4
+
+## Developer
+NINJA SHADOW Team
